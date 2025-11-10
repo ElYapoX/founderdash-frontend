@@ -1,0 +1,44 @@
+body.exporting-pdf {
+    background-color: #ffffff !important;
+}
+
+.exporting-pdf .bg-slate-800\/50,
+.exporting-pdf .bg-slate-900 {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+}
+
+.exporting-pdf .text-text-dark,
+.exporting-pdf .text-white {
+    color: #1e293b !important; /* un gris oscuro */
+}
+
+.exporting-pdf .text-slate-400 {
+    color: #64748b !important;
+}
+
+.exporting-pdf .border-slate-700,
+.exporting-pdf .border-slate-800 {
+    border-color: #e2e8f0 !important;
+}
+
+.exporting-pdf .text-green-400,
+.exporting-pdf .text-green-300 {
+    color: #16a34a !important;
+}
+
+.exporting-pdf .text-red-400,
+.exporting-pdf .text-red-300 {
+    color: #dc2626 !important;
+}
+
+/* Ocultar elementos no deseados */
+.exporting-pdf .sm\:pl-60 {
+    padding-left: 0 !important;
+}
+
+.exporting-pdf aside,
+.exporting-pdf #exportPdfButton,
+.exporting-pdf #logoutButton {
+    display: none !important;
+}
